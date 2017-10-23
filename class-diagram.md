@@ -1,1 +1,2 @@
 ![class diagram](https://github.com/MichalBeran/Movies-Catalogue/blob/master/diagrams/classDiagram.pdf)
+[class diagram](https://github.com/MichalBeran/Movies-Catalogue/blob/master/diagrams/classDiagram.pdf)
