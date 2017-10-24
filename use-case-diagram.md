@@ -1,1 +1,1 @@
-[class diagram](https://github.com/MichalBeran/Movies-Catalogue/blob/master/diagrams/classDiagram.pdf)
+[use case diagram](https://github.com/MichalBeran/Movies-Catalogue/blob/master/diagrams/useCaseDiagram.pdf)
